@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-12-24 13:37">
+  <shop>
+    <name>Немецкий по любви</name>
+    <company>Алеся | Немецкий по любви</company>
+    <url>https://vk.ru/vk_kalessja</url>
+    <currencies>
+      <currency id="RUR" rate="1"/>
+    </currencies>
+    <categories>
+      <category id="1">Немецкий язык</category>
+    </categories>
+    <offers>
+      <offer id="103" available="true">
+        <name>03 Karl und die geheimnisvolle Box</name>
+        <url>https://link.payform.ru/?paymentLinkId=81594843-f59a-45e8-8929-3f63e4a4c1ae</url>
+        <price>300</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://i.postimg.cc/RCw8NXfP/03-Karl-und-die-geheimnisvolle-Box-Oblozka-magazina.jpg</picture>
+        <description>Третья серия Karls kleine Abenteuer для детей 9–12 лет, уровень A0 с опорами / A1.1. Карл и Конрад находят таинственную коробку. Повторяем цвета и названия предметов, задаём вопросы Was ist das? Ist das ein …?, учимся отвечать с kein/keine и разгадываем секретный код. В комплекте рабочая тетрадь PDF, интерактивный HTML-урок с 12 экранами и играми, мультфильм MP4, отдельный аудиодиалог MP3 и карточки со словами. После оплаты на электронную почту придёт письмо со ссылкой на скачивание комплекта.</description>
+        <vendorCode>KARL-03</vendorCode>
+      </offer>
+    </offers>
+  </shop>
+</yml_catalog>
