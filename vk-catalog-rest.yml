@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-12-24 14:05">
+  <shop>
+    <name>Немецкий по любви</name>
+    <company>Алеся | Немецкий по любви</company>
+    <url>https://vk.ru/vk_kalessja</url>
+    <currencies>
+      <currency id="RUR" rate="1"/>
+    </currencies>
+    <categories>
+      <category id="1">Немецкий язык</category>
+    </categories>
+    <offers>
+      <offer id="201" available="true">
+        <name>01 Leo und der Zauberkuli</name>
+        <url>https://link.payform.ru/?paymentLinkId=ded1a674-6f3c-4314-9c69-9f64f824adec</url>
+        <price>200</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://raw.githubusercontent.com/k-alessja/-/main/covers/leo01.jpg</picture>
+        <description>Первая история о рыжеволосом Лео и волшебной ручке. Иллюстрированная рабочая тетрадь для начинающих, A0 с опорами / A1.1. Знакомимся с героем, читаем короткую историю, тренируем формы sein и haben, школьную лексику и простые высказывания. Формат PDF, 8 страниц. После оплаты на электронную почту придёт письмо со ссылкой на скачивание материала.</description>
+        <vendorCode>LEO-01</vendorCode>
+      </offer>
+      <offer id="202" available="true">
+        <name>02 Leo und der leere Rucksack</name>
+        <url>https://link.payform.ru/?paymentLinkId=f56f4e49-24b8-4ed0-a82a-773f25fd40f4</url>
+        <price>200</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://raw.githubusercontent.com/k-alessja/-/main/covers/leo02.jpg</picture>
+        <description>Вторая история из Leos Abenteuer, уровень A0+. У Лео пустой рюкзак! Вспоминаем школьные принадлежности, читаем и выполняем задания на отрицание kein/keine. Иллюстрированная рабочая тетрадь PDF, 8 страниц. После оплаты на электронную почту придёт письмо со ссылкой на скачивание материала.</description>
+        <vendorCode>LEO-02</vendorCode>
+      </offer>
+      <offer id="204" available="true">
+        <name>04 Detektiv Leo: Wo ist Bello?</name>
+        <url>https://link.payform.ru/?paymentLinkId=c0bc2d74-d4ac-4608-9413-3ef608ee8fde</url>
+        <price>250</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://raw.githubusercontent.com/k-alessja/-/main/covers/leo04.jpg</picture>
+        <description>Лео и друзья разгадывают субботнюю загадку: где же Белло? Уровень A0+. Читаем историю, отвечаем на вопросы и тренируем Akkusativ: einen, keinen, den. Иллюстрированная рабочая тетрадь PDF, 10 страниц. После оплаты на электронную почту придёт письмо со ссылкой на скачивание материала.</description>
+        <vendorCode>LEO-04</vendorCode>
+      </offer>
+      <offer id="205" available="true">
+        <name>05 Leo und das verrückte Picknick</name>
+        <url>https://link.payform.ru/?paymentLinkId=cca0beca-d9d2-476f-b8b4-83e378ea1fda</url>
+        <price>250</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://raw.githubusercontent.com/k-alessja/-/main/covers/leo05.jpg</picture>
+        <description>Лео и его друзья отправляются на воскресный пикник, но каждый хочет заниматься чем-то своим. Уровень A0+. Учимся говорить о желаниях и тренируем формы möchte, möchtest, möchten, möchtet в живом контексте. Иллюстрированная рабочая тетрадь PDF, 11 страниц. После оплаты на электронную почту придёт письмо со ссылкой на скачивание материала.</description>
+        <vendorCode>LEO-05</vendorCode>
+      </offer>
+      <offer id="206" available="true">
+        <name>06 Leo und der erste Schnee</name>
+        <url>https://link.payform.ru/?paymentLinkId=55a95402-8966-43e1-ae82-ade26c70363e</url>
+        <price>300</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://raw.githubusercontent.com/k-alessja/-/main/covers/leo06.jpg</picture>
+        <description>Шестая зимняя история о Лео, уровень A0+. Первый снег и зимние забавы! Повторяем артикли, kein/keine, können и möchte, читаем, слушаем и говорим. В комплекте рабочая тетрадь PDF (12 страниц), аудио MP3 и интерактивные зимние игры HTML. После оплаты на электронную почту придёт письмо со ссылкой на скачивание материала.</description>
+        <vendorCode>LEO-06</vendorCode>
+      </offer>
+      <offer id="102" available="true">
+        <name>02 Karl im Weihnachtschaos</name>
+        <url>https://link.payform.ru/?paymentLinkId=0180b131-74f8-4b61-8895-a75187edd107</url>
+        <price>300</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://raw.githubusercontent.com/k-alessja/-/main/covers/karl02.jpg</picture>
+        <description>Вторая серия Karls kleine Abenteuer для детей 9–12 лет, A0 с опорами / A1.1. Карл, Конрад и Рудольф ищут пропавшую звезду для ёлки. Отрабатываем рождественскую лексику, Wo ist …? и короткие ответы о месте. В комплекте рабочие листы PDF, интерактивный HTML-урок, аудиодиалог MP3, иллюстрированное видео и карточки со словами. После оплаты на электронную почту придёт письмо со ссылкой на скачивание материала.</description>
+        <vendorCode>KARL-02</vendorCode>
+      </offer>
+      <offer id="301" available="true">
+        <name>Die magische Weihnachtspost</name>
+        <url>https://link.payform.ru/?paymentLinkId=4f7d6a7b-99dc-42a3-9284-158f9d7019fc</url>
+        <price>250</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://raw.githubusercontent.com/k-alessja/-/main/covers/magic.jpg</picture>
+        <description>Интерактивная рождественская игра на haben и sein в Präsens с двумя уровнями сложности A0 и A1. На каждом уровне по 25 писем: выбираем правильную форму глагола, затем отправляем письмо в нужный почтовый ящик. Всего 50 заданий, мгновенная обратная связь, анимация и возможность повторной игры. Автономный HTML. После оплаты на электронную почту придёт письмо со ссылкой на скачивание материала.</description>
+        <vendorCode>MAGISCHE-POST</vendorCode>
+      </offer>
+      <offer id="302" available="true">
+        <name>A1 Schreiben Teil 1: 5 Formulare</name>
+        <url>https://link.payform.ru/?paymentLinkId=769bc980-2f5b-4599-b332-8daf4fc2d83f</url>
+        <price>200</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://raw.githubusercontent.com/k-alessja/-/main/covers/form.jpg</picture>
+        <description>Пять тренировочных вариантов Schreiben – Teil 1 (001–005) для уровня A1. Практикуемся извлекать нужные сведения из короткого текста и заполнять пропуски в формуляре. Подходит для подготовки к экзамену и самостоятельного повторения. PDF, 5 страниц. После оплаты на электронную почту придёт письмо со ссылкой на скачивание материала.</description>
+        <vendorCode>A1-FORMULARE-001-005</vendorCode>
+      </offer>
+    </offers>
+  </shop>
+</yml_catalog>
